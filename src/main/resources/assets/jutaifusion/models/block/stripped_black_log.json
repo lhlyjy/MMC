@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "jutaifusion:block/stripped_black_log",
+    "end": "jutaifusion:block/stripped_black_log_top"
+  }
+}

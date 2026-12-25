@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "jutaifusion:blue_fiber"
+    },
+    {
+      "item": "jutaifusion:blue_fiber"
+    },
+    {
+      "item": "jutaifusion:blue_fiber"
+    },
+    {
+      "item": "jutaifusion:blue_fiber"
+    },
+    {
+      "item": "jutaifusion:blue_fiber"
+    },
+    {
+      "item": "jutaifusion:blue_fiber"
+    },
+    {
+      "item": "jutaifusion:blue_fiber"
+    },
+    {
+      "item": "jutaifusion:blue_fiber"
+    },
+    {
+      "item": "jutaifusion:blue_fiber"
+    }
+  ],
+  "result": {
+    "item": "jutaifusion:blue_ingot"
+  }
+}

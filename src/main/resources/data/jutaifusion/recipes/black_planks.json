@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "jutaifusion:black_log"
+    }
+  ],
+  "result": {
+    "item": "jutaifusion:black_planks",
+    "count": 4
+  }
+}

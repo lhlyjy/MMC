@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "jutaifusion",
+	"version": "${version}",
+	"name": "聚态",
+	"description": "添加聚态矿、聚态工具与黑木。",
+	"authors": [
+		"聚态模组"
+	],
+	"license": "CC0-1.0",
+	"icon": 	"assets/jutaifusion/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.jutai.JutaiFusionMod"
+		]
+	},
+	"mixins": [
+		"jutaifusion.mixins.json",
+		{
+			"config": "jutaifusion.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}

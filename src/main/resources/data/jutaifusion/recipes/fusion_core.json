@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "jutaifusion:red_ingot"
+    },
+    {
+      "item": "jutaifusion:red_ingot"
+    },
+    {
+      "item": "jutaifusion:red_ingot"
+    },
+    {
+      "item": "jutaifusion:red_ingot"
+    },
+    {
+      "item": "jutaifusion:blue_ingot"
+    },
+    {
+      "item": "jutaifusion:blue_ingot"
+    },
+    {
+      "item": "jutaifusion:blue_ingot"
+    },
+    {
+      "item": "jutaifusion:blue_ingot"
+    },
+    {
+      "item": "jutaifusion:blue_ingot"
+    }
+  ],
+  "result": {
+    "item": "jutaifusion:fusion_core"
+  }
+}

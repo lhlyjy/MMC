@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "B#",
+    "B "
+  ],
+  "key": {
+    "#": {
+      "item": "jutaifusion:fusion_core"
+    },
+    "B": {
+      "item": "jutaifusion:blue_fiber"
+    }
+  },
+  "result": {
+    "item": "jutaifusion:fusion_axe"
+  }
+}

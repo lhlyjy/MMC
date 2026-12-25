@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "jutaifusion:block/black_log"
+    },
+    "axis=z": {
+      "model": "jutaifusion:block/black_log",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "jutaifusion:block/black_log",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

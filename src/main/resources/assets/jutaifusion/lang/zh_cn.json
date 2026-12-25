@@ -1,0 +1,16 @@
+{
+  "block.jutaifusion.condensed_ore": "聚态矿",
+  "block.jutaifusion.black_log": "黑木原木",
+  "block.jutaifusion.stripped_black_log": "去皮黑木原木",
+  "block.jutaifusion.black_planks": "黑木板",
+  "item.jutaifusion.blue_fiber": "蓝聚丝",
+  "item.jutaifusion.red_fiber": "红聚丝",
+  "item.jutaifusion.blue_ingot": "蓝聚锭",
+  "item.jutaifusion.red_ingot": "红聚锭",
+  "item.jutaifusion.fusion_core": "聚态融物",
+  "item.jutaifusion.fusion_sword": "聚态融剑",
+  "item.jutaifusion.fusion_pickaxe": "聚态融镐",
+  "item.jutaifusion.fusion_axe": "聚态融斧",
+  "item.jutaifusion.fusion_shovel": "聚态融锹",
+  "item.jutaifusion.fusion_hoe": "聚态融锄"
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "jutaifusion:block/stripped_black_log"
+    },
+    "axis=z": {
+      "model": "jutaifusion:block/stripped_black_log",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "jutaifusion:block/stripped_black_log",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

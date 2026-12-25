@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "jutaifusion:red_fiber"
+    },
+    {
+      "item": "jutaifusion:red_fiber"
+    },
+    {
+      "item": "jutaifusion:red_fiber"
+    },
+    {
+      "item": "jutaifusion:red_fiber"
+    },
+    {
+      "item": "jutaifusion:red_fiber"
+    },
+    {
+      "item": "jutaifusion:red_fiber"
+    },
+    {
+      "item": "jutaifusion:red_fiber"
+    },
+    {
+      "item": "jutaifusion:red_fiber"
+    },
+    {
+      "item": "jutaifusion:red_fiber"
+    }
+  ],
+  "result": {
+    "item": "jutaifusion:red_ingot"
+  }
+}
