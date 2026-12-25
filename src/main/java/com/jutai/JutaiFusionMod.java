@@ -10,7 +10,6 @@ import net.fabricmc.fabric.api.registry.FlammableBlockRegistry;
 import net.fabricmc.fabric.api.event.player.UseBlockCallback;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.fabricmc.fabric.api.loot.v2.LootTableEvents;
-import net.minecraft.core.Holder;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -27,23 +26,12 @@ import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.GenerationStep;
-import net.minecraft.world.level.levelgen.VerticalAnchor;
-import net.minecraft.world.level.levelgen.feature.ConfiguredFeature;
-import net.minecraft.world.level.levelgen.feature.Feature;
-import net.minecraft.world.level.levelgen.feature.OreConfiguration;
-import net.minecraft.world.level.levelgen.placement.BiomeFilter;
-import net.minecraft.world.level.levelgen.placement.CountPlacement;
-import net.minecraft.world.level.levelgen.placement.HeightRangePlacement;
-import net.minecraft.world.level.levelgen.placement.InSquarePlacement;
 import net.minecraft.world.level.levelgen.placement.PlacedFeature;
-import net.minecraft.world.level.levelgen.structure.templatesystem.BlockMatchTest;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
 import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
 import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
 import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
-
-import java.util.List;
 
 public class JutaiFusionMod implements ModInitializer {
     public static final String MOD_ID = "jutaifusion";
@@ -64,8 +52,6 @@ public class JutaiFusionMod implements ModInitializer {
     public static final Item RED_INGOT = registerItem("red_ingot", new Item(new Item.Properties()));
     public static final Item FUSION_CORE = registerItem("fusion_core", new Item(new Item.Properties()));
 
-    private static final ResourceKey<ConfiguredFeature<?, ?>> ORE_CONFIGURED_KEY =
-            ResourceKey.create(Registries.CONFIGURED_FEATURE, id("condensed_ore"));
     private static final ResourceKey<PlacedFeature> ORE_PLACED_KEY =
             ResourceKey.create(Registries.PLACED_FEATURE, id("condensed_ore_placed"));
 
@@ -139,20 +125,6 @@ public class JutaiFusionMod implements ModInitializer {
     }
 
     private static void registerOreFeature() {
-        ConfiguredFeature<?, ?> configured = new ConfiguredFeature<>(Feature.ORE,
-                new OreConfiguration(List.of(
-                        OreConfiguration.target(new BlockMatchTest(Blocks.STONE), CONDENSED_ORE.defaultBlockState()),
-                        OreConfiguration.target(new BlockMatchTest(Blocks.DEEPSLATE), CONDENSED_ORE.defaultBlockState())
-                ), 4));
-        Registry.register(BuiltInRegistries.CONFIGURED_FEATURE, ORE_CONFIGURED_KEY.location(), configured);
-
-        PlacedFeature placed = new PlacedFeature(Holder.direct(configured), List.of(
-                CountPlacement.of(7),
-                InSquarePlacement.spread(),
-                HeightRangePlacement.uniform(VerticalAnchor.absolute(-64), VerticalAnchor.absolute(-54)),
-                BiomeFilter.biome()
-        ));
-        Registry.register(BuiltInRegistries.PLACED_FEATURE, ORE_PLACED_KEY.location(), placed);
         BiomeModifications.addFeature(BiomeSelectors.foundInOverworld(), GenerationStep.Decoration.UNDERGROUND_ORES,
                 ORE_PLACED_KEY);
     }
